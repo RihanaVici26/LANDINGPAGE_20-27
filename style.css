@@ -304,6 +304,202 @@ transition:.4s;
 
 }
 
+/* ===========================
+   PRODUCT
+=========================== */
+
+.product-container{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:20px;
+}
+
+.card{
+
+    background:#fff;
+
+    border-radius:28px;
+
+    padding:18px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    overflow:hidden;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.card-body{
+
+    padding-top:20px;
+
+}
+
+.card-body h3{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#4A3C3C;
+
+    margin-bottom:10px;
+
+    letter-spacing:.3px;
+
+}
+
+.card-body p{
+
+    font-size:14px;
+
+    color:#8F8F8F;
+
+    line-height:1.7;
+
+    margin-bottom:18px;
+
+}
+
+.price-cart{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.price-cart span{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#8D5C74;
+
+}
+
+/* ===========================
+   TESTIMONIAL
+=========================== */
+
+.testimonial{
+    padding:90px 8%;
+}
+
+.testimonial-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.testimonial-card{
+
+    width:320px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.testimonial-card img{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid #F8DDE7;
+
+}
+
+.testimonial-card h4{
+
+    margin-top:18px;
+
+    color:#8D5C74;
+
+    font-size:18px;
+
+}
+
+.testimonial-card p{
+
+    margin-top:20px;
+
+    background:#FFF7FA;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    font-size:14px;
+
+    color:#666;
+
+    line-height:1.8;
+
+    font-weight:400;
+
+}
+
 
 /* ===========================
    ANIMATION
@@ -330,7 +526,224 @@ transition:.4s;
     }
 
 }
+/* ===========================
+   GALLERY
+=========================== */
 
+.gallery{
+
+    padding:90px 8%;
+
+}
+
+.gallery-grid{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.gallery-grid img{
+
+    width:900px;
+
+    max-width:100%;
+
+    border-radius:30px;
+
+    transition:.5s;
+
+    animation:galleryFloat 4s ease-in-out infinite;
+
+    cursor:pointer;
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.03);
+
+}
+
+@keyframes galleryFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:130px;
+
+    padding:70px 30px;
+
+    text-align:center;
+
+    background:#FFF4F8;
+
+}
+
+.footer-logo{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:20px;
+
+}
+
+.footer-logo i{
+
+    font-size:28px;
+
+    color:#8D5C74;
+
+}
+
+.footer-logo h3{
+
+    font-size:28px;
+
+    color:#8D5C74;
+
+}
+
+footer p{
+
+    margin-top:15px;
+
+    margin-bottom:45px;
+
+    font-size:16px;
+
+    color:#666;
+
+    line-height:1.8;
+
+}
+
+.footer-menu{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:90px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-menu h4{
+
+    margin-bottom:15px;
+
+    color:#8D5C74;
+
+}
+
+.footer-menu a{
+
+    display:block;
+
+    margin:8px 0;
+
+    color:#666;
+
+    transition:.3s;
+
+}
+
+.footer-menu a:hover{
+
+    color:#8D5C74;
+
+}
+.card{
+
+    animation:floatingCard 4s ease-in-out infinite;
+
+}
+
+.card:nth-child(2){
+
+    animation-delay:.5s;
+
+}
+
+.card:nth-child(3){
+
+    animation-delay:1s;
+
+}
+
+.card:nth-child(4){
+
+    animation-delay:1.5s;
+
+}
+
+.card:nth-child(5){
+
+    animation-delay:2s;
+
+}
+
+.card:nth-child(6){
+
+    animation-delay:2.5s;
+
+}
+
+@keyframes floatingCard{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
 
 /* ===========================
    RESPONSIVE
