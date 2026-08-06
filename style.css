@@ -17,10 +17,34 @@ html{
     scroll-behavior:smooth;
 }
 
-body{
+/* body{
     font-family:'Poppins',sans-serif;
     background:#FFF9F7;
     color:#473434;
+} */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:500px;
+
+height:500px;
+
+background:#ffd8e8;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+top:-200px;
+
+left:-150px;
+
+animation:moveBlob 15s infinite alternate;
+
 }
 
 img{
@@ -212,9 +236,17 @@ header{
 
 }
 
+.btn-primary{
+
+transition:.4s;
+
+}
+
+
+
 .btn-primary:hover{
 
-    transform:translateY(-6px);
+    transform:translateY(-8px);
 
     box-shadow:0 12px 25px rgba(141,92,116,.35);
 
